@@ -1,0 +1,7 @@
+{
+  "fileSystem": {
+    "localeDirectoryNotFound": "लोकेल निर्देशिका नहीं मिली: {{path}}",
+    "translationFileError": "अनुवाद फ़ाइल {{file}} लोड करने में त्रुटि: {{error}}",
+    "localeDirectoryError": "लोकेल निर्देशिका {{path}} पढ़ने में त्रुटि: {{error}}"
+  }
+}

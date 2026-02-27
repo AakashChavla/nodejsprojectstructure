@@ -1,0 +1,15 @@
+{
+  "success": {
+    "created": "User created successfully",
+    "updated": "User updated successfully",
+    "deleted": "User deleted successfully"
+  },
+  "error": {
+    "notFound": "User not found",
+    "alreadyExists": "User with this email already exists",
+    "fetchError": "Error fetching user",
+    "createError": "Error creating user",
+    "updateError": "Error updating user",
+    "deleteError": "Error deleting user"
+  }
+}

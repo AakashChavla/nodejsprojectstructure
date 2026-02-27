@@ -1,0 +1,29 @@
+{
+  "common": {
+    "validationFailed": "सत्यापन विफल"
+  },
+  "user": {
+    "nameRequired": "नाम आवश्यक है",
+    "nameLength": "नाम 2 से 100 अक्षरों के बीच होना चाहिए",
+    "nameFormat": "नाम में केवल अक्षर और रिक्त स्थान हो सकते हैं",
+    "emailRequired": "ईमेल आवश्यक है",
+    "emailInvalid": "कृपया एक मान्य ईमेल पता प्रदान करें",
+    "emailLength": "ईमेल 255 अक्षरों से अधिक नहीं होना चाहिए",
+    "passwordRequired": "पासवर्ड आवश्यक है",
+    "passwordLength": "पासवर्ड कम से कम 8 अक्षर लंबा होना चाहिए",
+    "passwordFormat": "पासवर्ड में कम से कम एक अपरकेस अक्षर, एक लोअरकेस अक्षर, एक नंबर और एक विशेष वर्ण होना चाहिए",
+    "isEmailVerifiedFormat": "isEmailVerified एक बूलियन मान होना चाहिए",
+    "userIdRequired": "उपयोगकर्ता ID आवश्यक है",
+    "userIdInvalid": "उपयोगकर्ता ID एक मान्य स्ट्रिंग होनी चाहिए"
+  },
+  "pagination": {
+    "pageInteger": "पेज कम से कम 1 पूर्णांक संख्या होनी चाहिए",
+    "limitRange": "सीमा 1 और 100 के बीच होनी चाहिए",
+    "sortByString": "sortBy एक वैध स्ट्रिंग फ़ील्ड नाम होना चाहिए",
+    "sortByInvalid": "sortBy एक वैध फ़ील्ड नाम होना चाहिए",
+    "sortOrderString": "sortOrder एक स्ट्रिंग होना चाहिए",
+    "sortOrderInvalid": "sortOrder केवल ASC या DESC होना चाहिए",
+    "searchString": "खोज एक स्ट्रिंग मान होना चाहिए",
+    "searchLength": "खोज 1 और 255 वर्णों के बीच होना चाहिए"
+  }
+}

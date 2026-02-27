@@ -1,0 +1,29 @@
+{
+  "common": {
+    "validationFailed": "માન્યતા નિષ્ફળ"
+  },
+  "user": {
+    "nameRequired": "નામ આવશ્યક છે",
+    "nameLength": "નામ 2 થી 100 અક્ષરો વચ્ચે હોવું જોઈએ",
+    "nameFormat": "નામમાં ફક્ત અક્ષરો અને જગ્યાઓ હોઈ શકે છે",
+    "emailRequired": "ઈમેલ આવશ્યક છે",
+    "emailInvalid": "કૃપા કરીને માન્ય ઈમેલ સરનામું આપો",
+    "emailLength": "ઈમેલ 255 અક્ષરોથી વધુ ન હોવું જોઈએ",
+    "passwordRequired": "પાસવર્ડ આવશ્યક છે",
+    "passwordLength": "પાસવર્ડ ઓછામાં ઓછો 8 અક્ષરો લાંબો હોવો જોઈએ",
+    "passwordFormat": "પાસવર્ડમાં ઓછામાં ઓછો એક અપરકેસ અક્ષર, એક લોઅરકેસ અક્ષર, એક નંબર અને એક વિશેષ અક્ષર હોવો જોઈએ",
+    "isEmailVerifiedFormat": "isEmailVerified બુલિયન મૂલ્ય હોવું જોઈએ",
+    "userIdRequired": "વપરાશકર્તા ID આવશ્યક છે",
+    "userIdInvalid": "વપરાશકર્તા ID માન્ય સ્ટ્રિંગ હોવી જોઈએ"
+  },
+  "pagination": {
+    "pageInteger": "પેજ ઓછામાં ઓછી 1 પૂર્ણાંક સંખ્યા હોવી જોઈએ",
+    "limitRange": "મર્યાદા 1 અને 100 વચ્ચે હોવી જોઈએ",
+    "sortByString": "sortBy માન્ય સ્ટ્રિંગ ફીલ્ડ નામ હોવું જોઈએ",
+    "sortByInvalid": "sortBy માન્ય ફીલ્ડ નામ હોવું જોઈએ",
+    "sortOrderString": "sortOrder સ્ટ્રિંગ હોવી જોઈએ",
+    "sortOrderInvalid": "sortOrder માત્ર ASC અથવા DESC હોવું જોઈએ",
+    "searchString": "શોધ સ્ટ્રિંગ મૂલ્ય હોવું જોઈએ",
+    "searchLength": "શોધ 1 અને 255 અક્ષરો વચ્ચે હોવું જોઈએ"
+  }
+}

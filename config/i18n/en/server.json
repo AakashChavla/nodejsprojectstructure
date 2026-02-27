@@ -1,0 +1,16 @@
+{
+  "startup": {
+    "running": "🚀 Server running on http://localhost:{{port}}",
+    "swaggerDocs": "📚 Swagger Docs: http://localhost:{{port}}/api-docs"
+  },
+  "database": {
+    "connected": "✅ Database connected successfully!",
+    "connectionFailed": "❌ Database connection failed:",
+    "disconnected": "🔌 Database disconnected."
+  },
+  "health": {
+    "ok": "Server is running",
+    "healthy": "Server is healthy and running normally",
+    "unhealthy": "Server is unhealthy - database connection failed"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "startup": {
+    "running": "🚀 સર્વર http://localhost:{{port}} પર ચાલી રહ્યું છે",
+    "swaggerDocs": "📚 Swagger Docs: http://localhost:{{port}}/api-docs"
+  },
+  "database": {
+    "connected": "✅ ડેટાબેઝ સફળતાપૂર્વક જોડાયેલ છે!",
+    "connectionFailed": "❌ ડેટાબેઝ કનેક્શન નિષ્ફળ:",
+    "disconnected": "🔌 ડેટાબેઝ ડિસ્કનેક્ટ થયો."
+  },
+  "health": {
+    "ok": "સર્વર ચાલી રહ્યું છે",
+    "healthy": "સર્વર સ્વસ્થ છે અને સામાન્ય રીતે ચાલી રહ્યું છે",
+    "unhealthy": "સર્વર અસ્વસ્થ છે - ડેટાબેઝ કનેક્શન નિષ્ફળ"
+  }
+}

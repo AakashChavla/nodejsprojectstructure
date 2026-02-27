@@ -1,0 +1,16 @@
+{
+  "general": {
+    "internalServer": "Internal server error",
+    "unexpected": "Unexpected error occurred:",
+    "routeNotFound": "Route not found"
+  },
+  "rateLimit": {
+    "tooManyRequests": "Too many requests from this IP, please try again later.",
+    "tooManyAuthAttempts": "Too many authentication attempts, please try again later.",
+    "tooManyRegistrations": "Too many accounts created from this IP, please try again later."
+  },
+  "database": {
+    "uniqueConstraint": "A record with this value already exists",
+    "recordNotFound": "The requested record was not found"
+  }
+}

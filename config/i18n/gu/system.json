@@ -1,0 +1,7 @@
+{
+  "fileSystem": {
+    "localeDirectoryNotFound": "લોકેલ ડિરેક્ટરી મળી નથી: {{path}}",
+    "translationFileError": "અનુવાદ ફાઇલ {{file}} લોડ કરવામાં ભૂલ: {{error}}",
+    "localeDirectoryError": "લોકેલ ડિરેક્ટરી {{path}} વાંચવામાં ભૂલ: {{error}}"
+  }
+}

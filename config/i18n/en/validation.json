@@ -1,0 +1,29 @@
+{
+  "common": {
+    "validationFailed": "Validation failed"
+  },
+  "user": {
+    "nameRequired": "Name is required",
+    "nameLength": "Name must be between 2 and 100 characters",
+    "nameFormat": "Name can only contain letters and spaces",
+    "emailRequired": "Email is required",
+    "emailInvalid": "Please provide a valid email address",
+    "emailLength": "Email must not exceed 255 characters",
+    "passwordRequired": "Password is required",
+    "passwordLength": "Password must be at least 8 characters long",
+    "passwordFormat": "Password must contain at least one uppercase letter, one lowercase letter, one number, and one special character",
+    "isEmailVerifiedFormat": "isEmailVerified must be a boolean value",
+    "userIdRequired": "User ID is required",
+    "userIdInvalid": "User ID must be a valid string"
+  },
+  "pagination": {
+    "pageInteger": "Page must be an integer number at least 1",
+    "limitRange": "Limit must be between 1 and 100",
+    "sortByString": "sortBy must be a valid string field name",
+    "sortByInvalid": "sortBy must be a valid field name",
+    "sortOrderString": "sortOrder must be a string",
+    "sortOrderInvalid": "sortOrder must be either ASC or DESC",
+    "searchString": "Search must be a string value",
+    "searchLength": "Search must be between 1 and 255 characters"
+  }
+}

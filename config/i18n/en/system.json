@@ -1,0 +1,7 @@
+{
+  "fileSystem": {
+    "localeDirectoryNotFound": "Locale directory not found: {{path}}",
+    "translationFileError": "Error loading translation file {{file}}: {{error}}",
+    "localeDirectoryError": "Error reading locale directory {{path}}: {{error}}"
+  }
+}

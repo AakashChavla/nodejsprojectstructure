@@ -1,0 +1,16 @@
+{
+  "general": {
+    "internalServer": "આંતરિક સર્વર ભૂલ",
+    "unexpected": "અપેક્ષિત ੍રુટિ:",
+    "routeNotFound": "રૂટ મળ્યો નથી"
+  },
+  "rateLimit": {
+    "tooManyRequests": "આ IP થી ઘણી બધી વિનંતીઓ, કૃપા કરીને પછી ફરી પ્રયાસ કરો.",
+    "tooManyAuthAttempts": "ઘણા બધા પ્રમાણીકરણ પ્રયાસો, કૃપા કરીને પછી ફરી પ્રયાસ કરો.",
+    "tooManyRegistrations": "આ IP થી ઘણા બધા ખાતા બનાવ્યા, કૃપા કરીને પછી ફરી પ્રયાસ કરો."
+  },
+  "database": {
+    "uniqueConstraint": "આ મૂલ્ય સાથેનો રેકોર્ડ પેહલેથી અસ્તિત્વમાં છે",
+    "recordNotFound": "વિનંતી કરેલ રેકોર્ડ મળ્યો નથી"
+  }
+}
